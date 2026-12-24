@@ -38,3 +38,9 @@ open ".build/DSH 清理助手.app"
 - 对照备份恢复 `~/.dsh/storages/workspace.json` 中相关的会话引用和归档、置顶标记。若此后有新会话，避免用旧索引直接覆盖。
 
 本工具没有自动恢复功能。异常断电或强制中止时，请同时检查 `~/.dsh/DSH-清理-*` 暂存目录。
+
+## 协议
+
+Copyright (C) 2026 LQME333，以 [GPL 3.0](LICENSE) 发布，并附加[署名条款](NOTICE.md)。
+
+欢迎使用、修改和分享。发布修改版时，请公开源代码，保留作者署名和[原项目链接](https://github.com/LQME333/DSH-Cleaner)，不要说成是自己原创的。
